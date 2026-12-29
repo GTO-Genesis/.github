@@ -4,11 +4,11 @@
 
 This organization publishes our public benchmarks, raw datasets, and standalone verification scripts so players, coaches, and researchers can audit our solver and AI claims independently.
 
-<a href="https://gtogenesis.com/try-ai-solver">
-  <img src="https://raw.githubusercontent.com/GTO-Genesis/.github/main/profile/solver-interface.png" alt="GTO Genesis study interface showing a custom Solver Engine AI flop solve on QsTs7h with 13x13 range matrix, action frequencies, and combo breakdown" width="820">
+<a href="https://gtogenesis.com">
+  <img src="https://raw.githubusercontent.com/GTO-Genesis/.github/main/profile/solver-interface-nl50gg.png" alt="GTO Genesis study interface showing an NL50 GG 100bb 6-max cash BTN vs BB single-raised pot flop strategy on Qh8d6c with 13x13 range matrix, action frequencies, and AA combo breakdown">
 </a>
 
-*Custom `QsTs7h` flop solve powered by Solver Engine AI in GTO Genesis. [Try this spot free at gtogenesis.com/try-ai-solver](https://gtogenesis.com/try-ai-solver).*
+*GTO Genesis study interface (NL50 GG 100bb 6-max cash, BTN vs BB single-raised pot on `Qh8d6c`). [Try a free custom AI flop solve at gtogenesis.com/try-ai-solver](https://gtogenesis.com/try-ai-solver).*
 
 ## Published benchmarks
 
