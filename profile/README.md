@@ -4,6 +4,12 @@
 
 This organization publishes our public benchmarks, raw datasets, and standalone verification scripts so players, coaches, and researchers can audit our solver and AI claims independently.
 
+<a href="https://gtogenesis.com/try-ai-solver">
+  <img src="https://raw.githubusercontent.com/GTO-Genesis/.github/main/profile/solver-interface.png" alt="GTO Genesis study interface showing a custom Solver Engine AI flop solve on QsTs7h with 13x13 range matrix, action frequencies, and combo breakdown" width="820">
+</a>
+
+*Custom `QsTs7h` flop solve powered by Solver Engine AI in GTO Genesis. [Try this spot free at gtogenesis.com/try-ai-solver](https://gtogenesis.com/try-ai-solver).*
+
 ## Published benchmarks
 
 All datasets, per-spot CSVs, complete strategy archives, and reproduction scripts live in [`GTO-Genesis/ai-benchmarks`](https://github.com/GTO-Genesis/ai-benchmarks).
